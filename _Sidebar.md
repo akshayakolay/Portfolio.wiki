@@ -1,4 +1,5 @@
 1. [Home](https://github.com/akshayakolay/Getting-Started-Guide-Snipping-Tool/wiki)
+2. [About the Guide]()
 
 2. [Getting to know Snipping Tool](https://github.com/akshayakolay/Getting-Started-Guide-Snipping-Tool/wiki/Getting-to-know-Snipping-Tool)
 
