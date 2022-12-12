@@ -6,7 +6,7 @@ Annotation adds extra information to a screenshot.
 ## Prerequisites
 i. Make sure that you are working on Windows 8.
 
-ii. [Capture a snip](https://github.com/akshayakolay/Getting-Started-Guide-Snipping-Tool/wiki/Take-a-snip) before adding annotation. 
+ii. [Capture a snip] before adding annotation. 
 
 ## Steps
 1. Select the Pen icon ![](https://github.com/akshayakolay/Getting-Started-Guide-Snipping-Tool/blob/main/Pen.png)
