@@ -26,5 +26,4 @@ ii. [Capture a snip] before adding annotation.
 You can view the annotated snip on the Snipping Tool window.
 
 ## Learn More
-You might also like [save a snip](https://github.com/akshayakolay/Getting-Started-Guide-Snipping-Tool/wiki/Save-a-Snip) 
-
+You might also like 
